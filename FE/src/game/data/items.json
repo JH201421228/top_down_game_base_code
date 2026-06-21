@@ -1,0 +1,29 @@
+[
+    {
+        "id": "potion_small",
+        "name": "Small Potion",
+        "type": "consumable",
+        "effect": {
+            "hp": 50
+        },
+        "price": 30
+    },
+    {
+        "id": "iron_sword",
+        "name": "Iron Sword",
+        "type": "weapon",
+        "stats": {
+            "attack": 5
+        },
+        "price": 150
+    },
+    {
+        "id": "leather_armor",
+        "name": "Leather Armor",
+        "type": "armor",
+        "stats": {
+            "defense": 3
+        },
+        "price": 120
+    }
+]

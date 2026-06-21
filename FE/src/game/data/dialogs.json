@@ -1,0 +1,17 @@
+{
+    "npc_village_elder": {
+        "name": "Village Elder",
+        "dialogs": [
+            "마을 밖에 슬라임이 늘어나고 있네.",
+            "자네가 슬라임을 5마리만 처치해주겠나?"
+        ],
+        "questId": "quest_slime_001"
+    },
+    "npc_healer": {
+        "name": "Healer",
+        "dialogs": [
+            "상처를 입었다면 포션을 사용해보세요.",
+            "인벤토리는 I 키로 열 수 있습니다."
+        ]
+    }
+}

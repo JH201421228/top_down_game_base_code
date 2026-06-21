@@ -1,0 +1,10 @@
+[
+    {
+        "id": "power_slash",
+        "name": "Power Slash",
+        "mpCost": 10,
+        "cooldownMs": 2500,
+        "damageMultiplier": 1.8,
+        "range": 52
+    }
+]

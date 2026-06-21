@@ -1,0 +1,19 @@
+[
+    {
+        "id": "quest_slime_001",
+        "title": "슬라임 소탕",
+        "description": "마을 밖 슬라임 5마리를 처치하자.",
+        "objectives": [
+            {
+                "type": "kill",
+                "target": "slime",
+                "count": 5
+            }
+        ],
+        "rewards": {
+            "exp": 100,
+            "gold": 50,
+            "items": ["potion_small"]
+        }
+    }
+]

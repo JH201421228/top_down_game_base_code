@@ -1,0 +1,165 @@
+.page {
+    width: min(1180px, 100%);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 36px 24px 48px;
+}
+
+.header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 3px 0 0;
+    font-size: clamp(1.7rem, 4vw, 2.7rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #77d5ff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+}
+
+.badge {
+    flex: 0 0 auto;
+    padding: 7px 11px;
+    border: 1px solid rgba(119, 213, 255, 0.34);
+    border-radius: 999px;
+    color: #a9e5ff;
+    background: rgba(23, 62, 84, 0.56);
+    font-size: 0.78rem;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 20px;
+    align-items: start;
+}
+
+.gamePanel,
+.guide {
+    border: 1px solid rgba(137, 184, 219, 0.16);
+    border-radius: 18px;
+    background: rgba(11, 20, 34, 0.88);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+
+.gamePanel {
+    padding: 12px;
+}
+
+.gameContainer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #050911;
+}
+
+.gameContainer canvas {
+    display: block;
+}
+
+.guide {
+    padding: 20px;
+}
+
+.guide section + section {
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(137, 184, 219, 0.12);
+}
+
+.guide h2 {
+    margin: 0 0 10px;
+    color: #dff5ff;
+    font-size: 0.98rem;
+}
+
+.guide ul {
+    display: grid;
+    gap: 7px;
+    margin: 0;
+    padding-left: 18px;
+    color: #aabdd1;
+    font-size: 0.86rem;
+}
+
+.controls {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+}
+
+.controls div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.controls dt {
+    color: #7e95aa;
+}
+
+.controls dd {
+    margin: 0;
+    color: #e3edf6;
+    text-align: right;
+}
+
+.nextStep p {
+    margin: 0;
+    color: #9eb2c6;
+    font-size: 0.86rem;
+}
+
+.nextStep code {
+    color: #87dcff;
+}
+
+@media (max-width: 850px) {
+    .page {
+        padding: 24px 14px 36px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .guide {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .guide section + section {
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+}
+
+@media (max-width: 620px) {
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .guide {
+        grid-template-columns: 1fr;
+    }
+
+    .guide section + section {
+        padding-top: 18px;
+        border-top: 1px solid rgba(137, 184, 219, 0.12);
+    }
+}

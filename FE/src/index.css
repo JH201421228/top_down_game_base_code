@@ -1,0 +1,73 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "base_font";
+    font-weight: 100 900;
+    /* Variable font */
+    font-style: normal;
+    font-display: swap;
+    /* 폰트 로딩 중에도 텍스트 표시 */
+    src: url("./assets/fonts/base_font.woff2") format("woff2");
+}
+
+:root {
+    font-family: "base_font", "Pretendard", "Noto Sans KR", sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #edf6ff;
+    background: #080d18;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background:
+        radial-gradient(circle at 50% 0%, rgba(46, 88, 118, 0.28), transparent 38rem),
+        #080d18;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+input,
+textarea,
+select {
+    font-family: inherit;
+    outline: none;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080d18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #30445d;
+    border-radius: 999px;
+}
